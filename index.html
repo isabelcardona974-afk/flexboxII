@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café La Plaza</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="icono.png">
+</head>
+<body>
+
+    
+    <header>
+        <h1>Café La Plaza</h1>
+
+        <input type="search" class="buscador" placeholder="Buscar..." aria-label="Buscar productos">
+
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <main>
+
+        
+        <aside>
+            <h2>Categorías</h2>
+            <ul>
+                <li><a href="#" class="activa">Bebidas calientes</a></li>
+                <li><a href="#">Bebidas frías</a></li>
+                <li><a href="#">Panadería</a></li>
+                <li><a href="#">Postres</a></li>
+            </ul>
+        </aside>
+
+        
+        <section class="productos" id="menu">
+            <h2>Nuestro menú</h2>
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta">
+                    <div class="imagen tinto"></div>
+                    <h3>Tinto</h3>
+                    <p class="descripcion">Café de origen, preparado en greca.</p>
+                    <p class="precio">$ 2.500</p>
+                    <button type="button">Agregar</button>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="imagen capuchino"></div>
+                    <h3>Capuchino</h3>
+                    <p class="descripcion">Espresso con leche espumada.</p>
+                    <p class="precio">$ 6.500</p>
+                    <button type="button">Agregar</button>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="imagen pandebono"></div>
+                    <h3>Pandebono</h3>
+                    <p class="descripcion">Recién horneado con queso y almidón de yuca, con la receta tradicional de la casa.</p>
+                    <p class="precio">$ 3.000</p>
+                    <button type="button">Agregar</button>
+                </article>
+
+                
+                <article class="tarjeta destacada">
+                    <div class="imagen granizado"></div>
+                    <span class="etiqueta">Producto del día</span>
+                    <h3>Granizado de café</h3>
+                    <p class="descripcion">Café, hielo y leche condensada, ideal para la tarde.</p>
+                    <p class="precio">$ 9.000</p>
+                    <button type="button">Agregar</button>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="imagen torta"></div>
+                    <h3>Torta de café</h3>
+                    <p class="descripcion">Porción.</p>
+                    <p class="precio">$ 7.500</p>
+                    <button type="button">Agregar</button>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="imagen brownie"></div>
+                    <h3>Brownie</h3>
+                    <p class="descripcion">Chocolate con nueces.</p>
+                    <p class="precio">$ 5.500</p>
+                    <button type="button">Agregar</button>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+   
+    <footer id="contacto">
+        <section class="columna">
+            <h3>Horario de atención</h3>
+            <p>Lunes a sábado</p>
+            <p>7:00 a. m. a 7:00 p. m.</p>
+        </section>
+
+        <section class="columna">
+            <h3>Dirección</h3>
+            <p>Calle 21 # 14-35</p>
+            <p>Armenia, Quindío</p>
+        </section>
+
+        <section class="columna">
+            <h3>Redes sociales</h3>
+            <p>Instagram · Facebook · WhatsApp</p>
+        </section>
+    </footer>
+
+</body>
+</html>
